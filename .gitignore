@@ -5,6 +5,9 @@ obj/
 *.suo
 .vs/
 
+## Latest local build (dotnet publish output), never committed
+Publish-latest/
+
 ## Rider / VS Code
 .idea/
 .vscode/
